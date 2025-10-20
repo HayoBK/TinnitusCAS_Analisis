@@ -142,6 +142,7 @@ df["Combinacion"] = df[list(patrones.keys())].apply(
     lambda x: ', '.join(x.index[x == True]), axis=1
 )
 
+
 # Contar combinaciones más frecuentes
 comb_freq = df["Combinacion"].value_counts().head(10)
 
@@ -152,7 +153,6 @@ plt.ylabel("Combinación de patrones")
 plt.title("Combinaciones más frecuentes de intervenciones")
 plt.tight_layout()
 plt.show()
-
 
 sns.clustermap(
     df[list(patrones.keys())].astype(int),
