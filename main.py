@@ -153,6 +153,7 @@ plt.title("Combinaciones más frecuentes de intervenciones")
 plt.tight_layout()
 plt.show()
 
+
 sns.clustermap(
     df[list(patrones.keys())].astype(int),
     cmap="Greens",
